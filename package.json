@@ -45,7 +45,7 @@
     "web-ext": "^10.6.0"
   },
   "dependencies": {
-    "preact": "^11.2.0",
+    "preact": "^11.3.0",
     "webextension-polyfill": "^0.12.0"
   },
   "author": {
